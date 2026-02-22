@@ -1,12 +1,19 @@
 package entities;
 
-import java.util.Collection;
-import java.util.HashSet;
-import java.util.Set;
+import entities.services.Course;
+
+import java.util.*;
 
 public class Teacher {
 
+    private String name;
+
+
     Set<Integer> students = new HashSet<>();
+
+    public Teacher (String name) {
+        this.name = name;
+    }
 
 
     @SafeVarargs
@@ -17,8 +24,21 @@ public class Teacher {
         }
     }
 
+
     public int getTotalStudents() {
+
         return students.size();
     }
 
+    public String getName() {
+        return name;
+    }
+
+    @Override
+    public String toString() {
+
+        return "Nome do professor: " + getName()
+                + "\ntotal de alunos: " + getTotalStudents();
+    }
 }
+

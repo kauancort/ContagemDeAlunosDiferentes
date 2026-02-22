@@ -16,9 +16,9 @@ public class Principal {
         Biology bio = new Biology();
         Chemistry chem = new Chemistry();
 
-        Teacher teacher = new Teacher();
+        Teacher teacher = new Teacher("Alex");
 
-        System.out.println("digite quantos alunos serão cadastrados: ");
+        System.out.println("digite quantos alunos serão cadastrados no curso de Arquitetura: ");
             int x = sc.nextInt();
             sc.nextLine();
 
@@ -31,17 +31,22 @@ public class Principal {
         }
 
         bio.addStudent(123);
-        bio.addStudent(123);
+        bio.addStudent(234);
         bio.addStudent(456);
 
         chem.addStudent(123);
         chem.addStudent(735);
         chem.addStudent(745);
 
-        teacher.addStudents(ac.getList(), bio.getList(), chem.getList());
 
+        teacher.addStudents(ac.getList(),bio.getList(), chem.getList());
 
-        System.out.println("Total de alunos: " +  teacher.getTotalStudents());
+        System.out.println("\narq lista: " + ac.getList());
+        System.out.println("lista de bio: " + bio.getList());
+        System.out.println("lista de quimica: " + chem.getList());
+
+        System.out.println();
+        System.out.println(teacher);
 
     }
 
